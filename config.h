@@ -1,6 +1,10 @@
 #pragma once
 
-/* overridden settings: */
+#define NO_ACTION_LAYER
 
-#undef PRODUCT
-#define PRODUCT Pegasus Hoof pcmulder layout
+// Debounce interval in ms for the 2015 matrix scanner.
+#define DEBOUNCE 5
+
+// Hold physical Esc while plugging in the Pegasus Hoof.
+#define BOOTMAGIC_ROW 6
+#define BOOTMAGIC_COLUMN 9
